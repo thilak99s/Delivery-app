@@ -1,0 +1,6 @@
+hour_band,orders,gmv_per_order,discount_per_order,delivery_fee_per_order,net_rev_per_order,rider_cost_per_order,pkg_cost_per_order,store_cost_per_order,cm_per_order,cm_total,on_time_pct,refund_rate_pct
+00-04 Night,29343,475.08,10.84,11.58,113.71,58.0,7.0,70.23,-21.52,-631513.43,80.31,2.72
+06-12 Morning,30545,573.51,11.63,15.0,138.61,34.0,7.0,0.0,97.61,2981613.32,66.46,1.88
+12-17 Afternoon,39435,579.37,11.73,15.0,139.88,34.0,7.0,0.0,98.88,3899384.56,67.13,1.8
+17-22 Evening,59747,573.48,11.77,15.0,138.58,34.0,7.0,0.0,97.58,5829943.37,66.1,1.77
+22-24 Late Evening,14656,575.48,11.74,15.0,139.02,42.0,7.0,0.0,90.02,1319372.51,67.34,1.85
